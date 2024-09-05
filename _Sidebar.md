@@ -6,5 +6,8 @@
     <ul>
       <li>[[Firewall]]</li>
     </ul>
+    <ul>
+      <li>[[NAT (Network Address Translation)]]</li>
+    </ul>
 </li>
 </ul>

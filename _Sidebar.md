@@ -9,6 +9,7 @@
     <ul>
       <li>[[NAT (Network Address Translation)]]</li>
       <li>[[DNS (Domain Name System)]]</li>
+      <li>[[DNS Exfiltration]]</li>
     </ul>
 </li>
 </ul>

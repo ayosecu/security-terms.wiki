@@ -2,3 +2,4 @@
 - [[Firewall]]
 - [[NAT (Network Address Translation)]]
 - [[DNS (Domain Name System)]]
+- [[DNS Exfiltration]]

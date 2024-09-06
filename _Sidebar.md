@@ -10,6 +10,7 @@
       <li>[[NAT (Network Address Translation)]]</li>
       <li>[[DNS (Domain Name System)]]</li>
       <li>[[DNS Exfiltration]]</li>
+      <li>[[ARP (Address Resolution Protocol)]]</li>
     </ul>
 </li>
 </ul>

@@ -23,6 +23,8 @@ Types of DNS Records
 4. MX Record (Mail Exchange Record): Specifies the mail server responsible for receiving emails for the domain.
 5. NS Record (Name Server Record): Specifies which DNS server is authoritative for a domain.
 6. TXT Record: Stores arbitrary text data, often used for email verification or security purposes.
+7. SOA (Start of Authority) Record: Defines key administrative details about a DNS zone, including the authoritative DNS server and settings for zone transfers and record caching.
+9. PTR (Pointer) Record: Used for reverse DNS lookups, allowing an IP address to be mapped back to a domain name. This is crucial for email server validation and network diagnostics.
 
 DNS Cache
 

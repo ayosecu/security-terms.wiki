@@ -1,3 +1,4 @@
 - [[OSI (Open Systems Interconnection) Model]]
 - [[Firewall]]
 - [[NAT (Network Address Translation)]]
+- [[DNS (Domain Name System)]]

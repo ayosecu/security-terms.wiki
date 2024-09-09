@@ -5,3 +5,4 @@
 - [[DNS Exfiltration]]
 - [[ARP (Address Resolution Protocol)]]
 - [[DHCP (Dynamic Host Configuration Protocol)]]
+- [[Multiplexing]]

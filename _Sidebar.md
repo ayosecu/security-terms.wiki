@@ -12,6 +12,7 @@
       <li>[[DNS Exfiltration]]</li>
       <li>[[ARP (Address Resolution Protocol)]]</li>
       <li>[[DHCP (Dynamic Host Configuration Protocol)]]</li>
+      <li>[[Multiplexing]]</li>
     </ul>
 </li>
 </ul>

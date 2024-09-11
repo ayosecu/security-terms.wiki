@@ -1,5 +1,3 @@
-# Networking 
-
 - [[OSI (Open Systems Interconnection) Model]]
 	- Application; layer 7 (and basically layers 5 & 6) (includes API, HTTP, etc).
 	- Transport; layer 4 (TCP/UDP).

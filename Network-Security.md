@@ -41,7 +41,7 @@
 	- Network scanning tool.
 - [[Person‐in‐the‐Middle (PitM)]]
 	- Understand PKI (public key infrastructure in relation to this).
-- VPN 
+- [[VPN (Virtual Private Network)]] 
 	- Hide traffic from ISP but expose traffic to VPN provider.
 - Tor 
 	- Traffic is obvious on a network. 

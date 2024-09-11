@@ -39,7 +39,7 @@
 	- Initial hop-limit is 128 for windows and 64 for *nix. Destination returns ICMP Echo Reply. 
 - [[Nmap (Network Mapper)]] 
 	- Network scanning tool.
-- Intercepts (PitM - Person in the middle)
+- [[Person‐in‐the‐Middle (PitM)]]
 	- Understand PKI (public key infrastructure in relation to this).
 - VPN 
 	- Hide traffic from ISP but expose traffic to VPN provider.

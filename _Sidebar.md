@@ -16,6 +16,7 @@
       <li>[[Traceroute]]</li>
       <li>[[Nmap (Network Mapper)]]</li>
       <li>[[Person‐in‐the‐Middle (PitM)]]</li>
+      <li>[[VPN (Virtual Private Network)]]</li>
     </ul>
 </li>
 </ul>

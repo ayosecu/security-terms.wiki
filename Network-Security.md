@@ -41,7 +41,7 @@
 	- Understand PKI (public key infrastructure in relation to this).
 - [[VPN (Virtual Private Network)]] 
 	- Hide traffic from ISP but expose traffic to VPN provider.
-- Tor 
+- [[Tor (The Onion Router)]] 
 	- Traffic is obvious on a network. 
 	- How do organised crime investigators find people on tor networks. 
 - Proxy  

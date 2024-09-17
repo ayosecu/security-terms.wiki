@@ -43,7 +43,7 @@
 	- Hide traffic from ISP but expose traffic to VPN provider.
 - [[Tor (The Onion Router)]] 
 	- Traffic is obvious on a network. 
-	- How do organised crime investigators find people on tor networks. 
+	- [[Investigating individuals on Tor networks]]
 - Proxy  
 	- Why 7 proxies won’t help you. 
 - BGP

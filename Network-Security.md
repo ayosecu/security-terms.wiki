@@ -44,7 +44,7 @@
 - [[Tor (The Onion Router)]] 
 	- Traffic is obvious on a network. 
 	- [[Investigating individuals on Tor networks]]
-- Proxy  
+- [[Proxy]]  
 	- Why 7 proxies won’t help you. 
 - BGP
 	- Border Gateway Protocol.

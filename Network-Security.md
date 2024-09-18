@@ -45,7 +45,7 @@
 	- Traffic is obvious on a network. 
 	- [[Investigating individuals on Tor networks]]
 - [[Proxy]]  
-	- Why 7 proxies won’t help you. 
+	- [[7 Proxies won't help you]] 
 - BGP
 	- Border Gateway Protocol.
 	- Holds the internet together.

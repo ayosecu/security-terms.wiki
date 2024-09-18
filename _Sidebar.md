@@ -18,6 +18,7 @@
       <li>[[Person‐in‐the‐Middle (PitM)]]</li>
       <li>[[VPN (Virtual Private Network)]]</li>
       <li>[[Tor (The Onion Router)]]</li>
+      <li>[[Proxy]]</li>
     </ul>
 </li>
 </ul>

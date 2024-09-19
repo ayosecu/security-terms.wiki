@@ -46,7 +46,7 @@
 	- [[Investigating individuals on Tor networks]]
 - [[Proxy]]  
 	- [[7 Proxies won't help you]] 
-- BGP
+- [[BGP (Border Gateway Protocol)]]
 	- Border Gateway Protocol.
 	- Holds the internet together.
 - Network traffic tools

@@ -59,7 +59,7 @@
 	- (443) 
 	- Super important to learn this, includes learning about handshakes, encryption, signing, certificate authorities, trust systems. A good [primer](https://english.ncsc.nl/publications/publications/2021/january/19/it-security-guidelines-for-transport-layer-security-2.1) on all these concepts and algorithms is made available by the Dutch cybersecurity center.
 	- POODLE, BEAST, CRIME, BREACH, HEARTBLEED.
-- TCP/UDP
+- [[TCP/UDP]]
 	- Web traffic, chat, voip, traceroute.
 	- TCP will throttle back if packets are lost but UDP doesn't. 
 	- Streaming can slow network TCP connections sharing the same network.

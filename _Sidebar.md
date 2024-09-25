@@ -25,6 +25,7 @@
       <li>[[HTTP(S)]]</li>
       <li>[[SSL/TLS]]</li>
       <li>[[TCP/UDP]]</li>
+      <li>[[ICMP]]</li>
     </ul>
 </li>
 </ul>

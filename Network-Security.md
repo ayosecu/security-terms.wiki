@@ -63,7 +63,7 @@
 	- Web traffic, chat, voip, traceroute.
 	- TCP will throttle back if packets are lost but UDP doesn't. 
 	- Streaming can slow network TCP connections sharing the same network.
-- ICMP 
+- [[ICMP]] 
 	- Ping and traceroute.
 - Mail
 	- SMTP (25, 587, 465)

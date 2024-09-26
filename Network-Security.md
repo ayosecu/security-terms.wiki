@@ -65,7 +65,7 @@
 	- Streaming can slow network TCP connections sharing the same network.
 - [[ICMP]] 
 	- Ping and traceroute.
-- Mail
+- [[Email Protocols]]
 	- SMTP (25, 587, 465)
 	- IMAP (143, 993)
 	- POP3 (110, 995)

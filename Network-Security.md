@@ -72,7 +72,7 @@
 - [[SSH]] 
 	- (22)
 	- Handshake uses asymmetric encryption to exchange symmetric key.
-- Telnet
+- [[Telnet]]
 	- (23, 992)
 	- Allows remote communication with hosts.
 - ARP  

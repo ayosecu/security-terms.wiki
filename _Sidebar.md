@@ -28,6 +28,7 @@
       <li>[[ICMP]]</li>
       <li>[[Email Protocols]]</li>
       <li>[[SSH]]</li>
+      <li>[[Telnet]]</li>
     </ul>
 </li>
 </ul>

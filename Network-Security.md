@@ -69,7 +69,7 @@
 	- SMTP (25, 587, 465)
 	- IMAP (143, 993)
 	- POP3 (110, 995)
-- SSH 
+- [[SSH]] 
 	- (22)
 	- Handshake uses asymmetric encryption to exchange symmetric key.
 - Telnet

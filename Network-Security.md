@@ -75,7 +75,7 @@
 - [[Telnet]]
 	- (23, 992)
 	- Allows remote communication with hosts.
-- ARP  
+- [[ARP]]  
 	- Who is 0.0.0.0? Tell 0.0.0.1.
 	- Linking IP address to MAC, Looks at cache first.
 - DHCP 

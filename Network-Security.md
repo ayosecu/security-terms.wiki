@@ -80,7 +80,7 @@
 	- Linking IP address to MAC, Looks at cache first.
 - [[IRC]] 
 	- Understand use by hackers (botnets).
-- FTP/SFTP 
+- [[FTP/SFTP]] 
 	- (21, 22)
 - RPC 
 	- Predefined set of tasks that remote clients can execute.

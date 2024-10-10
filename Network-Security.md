@@ -82,7 +82,7 @@
 	- Understand use by hackers (botnets).
 - [[FTP/SFTP]] 
 	- (21, 22)
-- RPC 
+- [[RPC]] 
 	- Predefined set of tasks that remote clients can execute.
 	- Used inside orgs. 
 - Service ports

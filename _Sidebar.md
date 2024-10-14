@@ -33,6 +33,7 @@
       <li>[[IRC]]</li>
       <li>[[FTP/SFTP]]</li>
       <li>[[RPC]]</li>
+      <li>[[Service Ports]]</li>
     </ul>
 </li>
 </ul>

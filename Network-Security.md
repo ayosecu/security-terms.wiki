@@ -85,7 +85,7 @@
 - [[RPC]] 
 	- Predefined set of tasks that remote clients can execute.
 	- Used inside orgs. 
-- Service ports
+- [[Service Ports]]
 	- 0 - 1023: Reserved for common services - sudo required. 
 	- 1024 - 49151: Registered ports used for IANA-registered services. 
 	- 49152 - 65535: Dynamic ports that can be used for anything. 

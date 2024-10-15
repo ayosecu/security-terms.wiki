@@ -34,6 +34,7 @@
       <li>[[FTP/SFTP]]</li>
       <li>[[RPC]]</li>
       <li>[[Service Ports]]</li>
+      <li>[[HTTP Header]]</li>
     </ul>
 </li>
 </ul>

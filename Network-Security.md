@@ -117,6 +117,6 @@
 	- Destination port
 	- Length
 	- Checksum
-- Broadcast domains and collision domains. 
+- [[Broadcast Domain vs Collision Domain]]
 - Root stores
 - CAM table overflow

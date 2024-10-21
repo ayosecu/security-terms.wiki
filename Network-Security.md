@@ -100,7 +100,7 @@
 	- Referrer
 	- Return address
 	- Expected Size?
-- HTTP Response Header
+- [[HTTP Response Headers]]
 	- HTTP version
 	- Status Codes: 
 		- 1xx: Informational Response

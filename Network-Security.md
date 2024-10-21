@@ -118,5 +118,5 @@
 	- Length
 	- Checksum
 - [[Broadcast Domain vs Collision Domain]]
-- Root stores
+- [[Root Store]]
 - CAM table overflow

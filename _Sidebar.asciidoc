@@ -40,6 +40,6 @@
 .Detection
 [%collapsible]
 ====
-. link:./subitem3[Subitem 3]
+. link:./IDS[IDS]
 . link:./subitem4[Subitem 4]
 ====

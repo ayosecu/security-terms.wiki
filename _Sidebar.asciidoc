@@ -41,5 +41,5 @@
 [%collapsible]
 ====
 . link:./IDS[IDS]
-. link:./subitem4[Subitem 4]
+. link:./SIEM[SIEM]
 ====

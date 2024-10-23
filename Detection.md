@@ -10,7 +10,7 @@
 	- Indicator of compromise (often shared amongst orgs/groups).
 	- Specific details (e.g. IP addresses, hashes, domains)
 
-- [[Security-Signals-(Create,-Triage,-Alert)]]
+- [[Security Signals (Create, Triage, Alert)]]
 	- Things that create signals
 		- Honeypots, snort.
 	- Things that triage signals

@@ -45,4 +45,6 @@
 . link:./IOC[IOC]
 . link:./Security-Signals-(Create,-Triage,-Alert)[Security Signals (Create, Triage, Alert)]
 . link:./Signatures[Signatures]
+. link:./Anomaly---Behavior%E2%80%90Based-Detection[Anomaly/Behavior-Based Detection]
+
 ====

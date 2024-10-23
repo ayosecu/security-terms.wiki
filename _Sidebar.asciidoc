@@ -42,4 +42,5 @@
 ====
 . link:./IDS[IDS]
 . link:./SIEM[SIEM]
+. link:./IOC[IOC]
 ====

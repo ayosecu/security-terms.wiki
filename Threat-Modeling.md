@@ -1,4 +1,4 @@
-- Threat Matrix
+- [[Threat Matrix]]
 - Trust Boundries
 - Security Controls
 - STRIDE framework

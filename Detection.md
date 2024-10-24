@@ -38,7 +38,7 @@
 	- Antivirus software notifications.
 	- Large amounts of upload traffic.
 
-- Honey pots
+- [[Honeypots]]
 	- Canary tokens.
 	- Dummy internal service / web server, can check traffic, see what attacker tries.
 

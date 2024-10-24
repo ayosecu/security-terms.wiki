@@ -32,7 +32,7 @@
 	- Can also look for things that a hacker might specifically do (eg, HISTFILE commands, accessing /proc).
 	- If someone is inside the network- If action could be suspicious, increase log verbosity for that user.
 
-- Firewall rules
+- [[Firewall Rules]]
 	- Brute force (trying to log in with a lot of failures).
 	- Detecting port scanning (could look for TCP SYN packets with no following SYN ACK/ half connections).
 	- Antivirus software notifications.

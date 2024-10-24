@@ -56,5 +56,5 @@
 .Threat Modeling
 [%collapsible]
 ====
-. link:./Detection-Related-Tools[Detection Related Tools]
+. link:./Threat-Matrix[Threat Matrix]
 ====

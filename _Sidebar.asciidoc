@@ -49,4 +49,5 @@
 . link:./Anomaly-or-Behavior%E2%80%90Based-Detection[Anomaly or Behavior-Based Detection]
 . link:./Firewall-Rules[Firewall Rules]
 . link:./Honeypots[Honeypots]
+. link:./Things-to-Know-About-Attackers[Things to Know About Attackers]
 ====

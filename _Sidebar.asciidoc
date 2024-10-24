@@ -36,6 +36,8 @@
 . link:./Broadcast-Domain-vs-Collision-Domain[Broadcast Domain vs Collision Domain]
 . link:./Root-Store[Root Store]
 . link:./CAM-Table-Overflow[CAM Table Overflow]
+. link:./Firewall-Rules[Firewall Rules]
+
 ====
 .Detection
 [%collapsible]

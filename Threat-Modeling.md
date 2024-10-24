@@ -1,0 +1,12 @@
+- Threat Matrix
+- Trust Boundries
+- Security Controls
+- STRIDE framework
+	- **S**poofing
+	- **T**ampering
+	- **R**epudiation
+	- **I**nformation disclosure
+	- **D**enial of service
+	- **E**levation of privilege 
+- [MITRE Att&ck](https://attack.mitre.org/) framework
+- [Excellent talk](https://www.youtube.com/watch?v=vbwb6zqjZ7o) on "Defense Against the Dark Arts" by Lilly Ryan (contains *many* Harry Potter spoilers)

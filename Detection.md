@@ -56,7 +56,7 @@
 	- Traffic patterns.
 	- Execution logs.
 
-- Detection related tools
+- [[Detection related tools]]
 	- Splunk.
 	- Arcsight.
 	- Qradar.

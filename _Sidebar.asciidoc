@@ -57,4 +57,5 @@
 [%collapsible]
 ====
 . link:./Threat-Matrix[Threat Matrix]
+. link:./Trust-Boundaries[Trust Boundaries]
 ====

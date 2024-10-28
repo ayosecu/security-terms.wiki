@@ -1,6 +1,6 @@
 - [[Threat Matrix]]
 - [[Trust Boundaries]]
-- Security Controls
+- [[Security Controls]]
 - STRIDE framework
 	- **S**poofing
 	- **T**ampering

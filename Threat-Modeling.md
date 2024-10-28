@@ -1,5 +1,5 @@
 - [[Threat Matrix]]
-- Trust Boundries
+- [[Trust Boundaries]]
 - Security Controls
 - STRIDE framework
 	- **S**poofing

@@ -66,6 +66,7 @@
 [%collapsible]
 ====
 . link:./Privacy-Incidents-vs-Information-Security-Incidents[Privacy Incidents vs Information Security Incidents]
+. link:./Know-when-to-talk-to-legal,-users,-managers,-directors[Know when to talk to legal, users, managers, directors]
 ====
 
 

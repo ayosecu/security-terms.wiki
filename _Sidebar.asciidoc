@@ -62,3 +62,10 @@
 . link:./STRIDE-Framework[STRIDE Framework]
 . link:./MITRE-ATT&CK-Framework[MITRE ATT&CK Framework]
 ====
+.Incident Management
+[%collapsible]
+====
+. link:./Privacy-Incidents-vs-Information-Security-Incidents[Privacy Incidents vs Information Security Incidents]
+====
+
+

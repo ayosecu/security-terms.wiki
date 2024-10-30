@@ -2,7 +2,7 @@
 - [[Know when to talk to legal, users, managers, directors]]
 - [[Run a scenario from A to Z]], how would you ...
 
-- Good practices for running incidents 
+- [[Good Practices for Running Incidents]]
 	- How to delegate.
 	- Who does what role.
 	- How is communication managed + methods of communication.

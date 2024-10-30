@@ -13,7 +13,7 @@
 	- Metrics to assign Priorities (e.g. what needs to happen until you increase the prio for a case)
 	- Use playbooks if available
 
-- Important things to know and understand
+- [[Important Things to Know and Understand]]
 	- Type of alerts, how these are triggered.
 	- Finding the root cause.
 	- Understand stages of an attack (e.g. cyber-killchain)

@@ -68,6 +68,7 @@
 . link:./Privacy-Incidents-vs-Information-Security-Incidents[Privacy Incidents vs Information Security Incidents]
 . link:./Know-when-to-talk-to-legal,-users,-managers,-directors[Know when to talk to legal, users, managers, directors]
 . link:./Run-a-scenario-from-A-to-Z[Run a scenario from A to Z]
+. link:./Good-Practices-for-Running-Incidents[Good Practices for Running Incidents]
 ====
 
 

@@ -75,6 +75,7 @@
 [%collapsible]
 ====
 . link:./Evidence-Volatility[Evidence Volatility]
+. link:./Network-Forensics[Network Forensics]
 ====
 
 

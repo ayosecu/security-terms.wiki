@@ -1,7 +1,7 @@
 
  - [[Evidence Volatility]] (network vs memory vs disk)
 
- - Network forensics
+ - [[Network Forensics]]
 	- DNS logs / passive DNS
 	- Netflow
 	- Sampling rate

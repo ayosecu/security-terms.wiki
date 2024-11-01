@@ -89,5 +89,6 @@
 . link:./Resource-Development[Resource Development]
 . link:./Initial-Access[Initial Access]
 . link:./Execution[Execution]
+. link:./Persistence[Persistence]
 
 

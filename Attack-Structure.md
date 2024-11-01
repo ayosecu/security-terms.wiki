@@ -11,7 +11,7 @@ Practice describing security concepts in the context of an attack. These categor
 	- Hardware placements.
 	- Supply chain compromise.
 	- Exploit public-facing apps.
-- Execution
+- [[Execution]]
 	- Shells & interpreters (powershell, python, javascript, etc.).
 	- Scheduled tasks, Windows Management Instrumentation (WMI).
 - Persistence

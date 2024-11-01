@@ -6,7 +6,7 @@ Practice describing security concepts in the context of an attack. These categor
 	- Get infrastructure (via compromise or otherwise).
 	- Build malware.
 	- Compromise accounts.
-- Initial access
+- [[Initial access]]
 	- Phishing.
 	- Hardware placements.
 	- Supply chain compromise.

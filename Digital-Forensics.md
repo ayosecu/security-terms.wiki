@@ -27,7 +27,7 @@
 	- Google Rapid Response (GRR) / Rekall
 	- WinDbg
 
-  - Mobile forensics
+  - [[Mobile Forensics]]
 	- Jailbreaking devices, implications
 	- Differences between mobile and computer forensics
 	- Android vs. iPhone

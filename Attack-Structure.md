@@ -2,7 +2,7 @@ Practice describing security concepts in the context of an attack. These categor
 
 - [[Reconnaissance]]
 	- OSINT, Google dorking, Shodan.
-- Resource development
+- [[Resource Development]]
 	- Get infrastructure (via compromise or otherwise).
 	- Build malware.
 	- Compromise accounts.

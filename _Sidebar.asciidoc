@@ -82,6 +82,11 @@
 . link:./Anti-Forensics[Anti Forensics]
 . link:./Chain-of-Custody[Chain of Custody]
 ====
+.Attack Structure
+[%collapsible]
+====
+. link:./Reconnaissance[Reconnaissance]
+
 
 
 

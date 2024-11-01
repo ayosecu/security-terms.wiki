@@ -36,5 +36,5 @@
 	- How does malware try to hide?
 	- Timestomping
 
-  - Chain of custody
+  - [[Chain of Custody]]
   	- Handover notes 

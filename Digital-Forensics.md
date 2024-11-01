@@ -6,7 +6,7 @@
 	- Netflow
 	- Sampling rate
 
- - Disk forensics
+ - [[Disk Forensics]]
 	- Disk imaging
 	- Filesystems (NTFS / ext2/3/4 / AFPS)
 	- Logs (Windows event logs, Unix system logs, application logs)

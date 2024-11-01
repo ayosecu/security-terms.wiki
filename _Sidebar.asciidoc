@@ -80,6 +80,7 @@
 . link:./Memory-Forensics[Memory Forensics]
 . link:./Mobile-Forensics[Mobile Forensics]
 . link:./Anti-Forensics[Anti Forensics]
+. link:./Chain-of-Custody[Chain of Custody]
 ====
 
 

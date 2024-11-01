@@ -86,7 +86,7 @@
 [%collapsible]
 ====
 . link:./Reconnaissance[Reconnaissance]
-
+. link:./Resource-Development[Resource Development]
 
 
 

@@ -78,6 +78,7 @@
 . link:./Network-Forensics[Network Forensics]
 . link:./Disk-Forensics[Disk Forensics]
 . link:./Memory-Forensics[Memory Forensics]
+. link:./Mobile-Forensics[Mobile Forensics]
 ====
 
 

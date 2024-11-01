@@ -14,7 +14,7 @@ Practice describing security concepts in the context of an attack. These categor
 - [[Execution]]
 	- Shells & interpreters (powershell, python, javascript, etc.).
 	- Scheduled tasks, Windows Management Instrumentation (WMI).
-- Persistence
+- [[Persistence]]
 	- Additional accounts/creds.
 	- Start-up/log-on/boot scripts, modify launch agents, DLL side-loading, Webshells.
 	- Scheduled tasks.

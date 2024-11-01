@@ -32,7 +32,7 @@
 	- Differences between mobile and computer forensics
 	- Android vs. iPhone
 
-  - Anti forensics
+  - [[Anti Forensics]]
 	- How does malware try to hide?
 	- Timestomping
 

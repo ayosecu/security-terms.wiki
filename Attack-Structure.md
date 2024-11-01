@@ -1,6 +1,6 @@
 Practice describing security concepts in the context of an attack. These categories are a rough guide on attack structure for a targeted attack. Non-targeted attacks tend to be a bit more "all-in-one".
 
-- Reconnaissance
+- [[Reconnaissance]]
 	- OSINT, Google dorking, Shodan.
 - Resource development
 	- Get infrastructure (via compromise or otherwise).

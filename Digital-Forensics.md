@@ -16,7 +16,7 @@
 	- FTK imager
 	- encase
 
- - Memory forensics
+ - [[Memory Forensics]]
 	- Memory acquisition (footprint, smear, hiberfiles)
 	- Virtual vs physical memory
 	- Life of an executable

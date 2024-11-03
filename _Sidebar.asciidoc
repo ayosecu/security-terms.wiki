@@ -90,5 +90,6 @@
 . link:./Initial-Access[Initial Access]
 . link:./Execution[Execution]
 . link:./Persistence[Persistence]
+. link:./Privilege-Escalation[Privilege Escalation]
 
 

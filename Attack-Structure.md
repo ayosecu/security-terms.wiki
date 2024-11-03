@@ -18,7 +18,7 @@ Practice describing security concepts in the context of an attack. These categor
 	- Additional accounts/creds.
 	- Start-up/log-on/boot scripts, modify launch agents, DLL side-loading, Webshells.
 	- Scheduled tasks.
-- Privilege escalation
+- [[Privilege Escalation]]
 	- Sudo, token/key theft, IAM/group policy modification.
 	- Many persistence exploits are PrivEsc methods too.
 - Defense evasion

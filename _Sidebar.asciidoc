@@ -91,5 +91,5 @@
 . link:./Execution[Execution]
 . link:./Persistence[Persistence]
 . link:./Privilege-Escalation[Privilege Escalation]
-
+, link:./Defense-Evasion[Defense Evasion]
 

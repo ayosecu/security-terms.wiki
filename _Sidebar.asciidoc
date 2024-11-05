@@ -99,3 +99,8 @@
 . link:./Exfiltration[Exfiltration]
 . link:./Command-and-Control-(C2)[Command and Control (C2)]
 . link:./Impact[Impact]
+====
+.Exploits
+[%collapsible]
+====
+

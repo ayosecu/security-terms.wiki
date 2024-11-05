@@ -95,3 +95,4 @@
 . link:./Credential-Access[Credential Access]
 . link:./Discovery[Discovery]
 . link:./Lateral-Movement[Lateral Movement]
+. link:./Collection[Collection]

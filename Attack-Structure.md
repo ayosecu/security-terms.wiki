@@ -34,7 +34,7 @@ Practice describing security concepts in the context of an attack. These categor
 	- Network scanning.
 	- Find accounts by listing policies.
 	- Find remote systems, software and system info, VM/sandbox.
-- Lateral movement
+- [[Lateral Movement]]
 	- SSH/RDP/SMB.
 	- Compromise shared content, internal spear phishing.
 	- Pass the hash/ticket, tokens, cookies.

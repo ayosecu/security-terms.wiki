@@ -96,4 +96,5 @@
 . link:./Discovery[Discovery]
 . link:./Lateral-Movement[Lateral Movement]
 . link:./Collection[Collection]
-. link:/Exfiltration[Exfiltration]
+. link:./Exfiltration[Exfiltration]
+. link:./Command-and-Control-(C2)[Command and Control (C2)]

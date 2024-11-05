@@ -93,3 +93,4 @@
 . link:./Privilege-Escalation[Privilege Escalation]
 . link:./Defense-Evasion[Defense Evasion]
 . link:./Credential-Access[Credential Access]
+. link:./Discovery[Discovery]

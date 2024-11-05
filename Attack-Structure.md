@@ -38,11 +38,11 @@ Practice describing security concepts in the context of an attack. These categor
 	- SSH/RDP/SMB.
 	- Compromise shared content, internal spear phishing.
 	- Pass the hash/ticket, tokens, cookies.
-- Collection
+- [[Collection]]
 	- Database dumps.
 	- Audio/video/screen capture, keylogging.
 	- Internal documentation, network shared drives, internal traffic interception.
-- Exfiltration
+- [[Exfiltration]]
 	- Removable media/USB, Bluetooth exfil.
 	- C2 channels, DNS exfil, web services like code repos & Cloud backup storage.
 	- Scheduled transfers.

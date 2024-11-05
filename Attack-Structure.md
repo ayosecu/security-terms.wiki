@@ -21,7 +21,7 @@ Practice describing security concepts in the context of an attack. These categor
 - [[Privilege Escalation]]
 	- Sudo, token/key theft, IAM/group policy modification.
 	- Many persistence exploits are PrivEsc methods too.
-- Defense evasion
+- [[Defense Evasion]]
 	- Disable detection software & logging.
 	- Revert VM/Cloud instances.
 	- Process hollowing/injection, bootkits.

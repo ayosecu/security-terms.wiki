@@ -46,11 +46,11 @@ Practice describing security concepts in the context of an attack. These categor
 	- Removable media/USB, Bluetooth exfil.
 	- C2 channels, DNS exfil, web services like code repos & Cloud backup storage.
 	- Scheduled transfers.
-- Command and control
+- [[Command and Control (C2)]]
 	- Web service (dead drop resolvers, one-way/bi-directional traffic), encrypted channels.
 	- Removable media.
 	- Steganography, encoded commands.
-- Impact
+- [[Impact]]
 	- Deleted accounts or data, encrypt data (like ransomware).
 	- Defacement.
 	- Denial of service, shutdown/reboot systems.

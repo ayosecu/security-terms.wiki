@@ -25,12 +25,12 @@ Practice describing security concepts in the context of an attack. These categor
 	- Disable detection software & logging.
 	- Revert VM/Cloud instances.
 	- Process hollowing/injection, bootkits.
-- Credential access
+- [[Credential Access]]
 	- Brute force, access password managers, keylogging.
 	- etc/passwd & etc/shadow.
 	- Windows DCSync, Kerberos Gold & Silver tickets.
 	- Clear-text creds in files/pastebin, etc.
-- Discovery
+- [[Discovery]]
 	- Network scanning.
 	- Find accounts by listing policies.
 	- Find remote systems, software and system info, VM/sandbox.

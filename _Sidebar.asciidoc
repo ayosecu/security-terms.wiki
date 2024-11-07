@@ -103,4 +103,4 @@
 .Exploits
 [%collapsible]
 ====
-. link:./Three-Ways-to-Attack---Social,-Physical,-Network[Three Ways to Attack - Social, Physical, Network]
+. link:./Three-Ways-to-Attack-%E2%80%90-Social,-Physical,-Network[Three Ways to Attack - Social, Physical, Network]

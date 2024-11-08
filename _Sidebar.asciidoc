@@ -108,3 +108,8 @@
 . link:./Remote-Control[Remote Control]
 . link:./Spoofing[Spoofing]
 . link:./Tools[Tools]
+====
+.Malware & Reversing
+[%collapsible]
+====
+. link:./Interesting-Malware[Interesting Malware]

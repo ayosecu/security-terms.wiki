@@ -5,4 +5,4 @@
 - [[Digital Forensics]]
 - [[Attack Structure]]
 - [[Exploits]]
-- [[Interesting Malware]]
+- [[Malware & Reversing]]

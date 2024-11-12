@@ -116,3 +116,8 @@
 . link:./Malware-Features[Malware Features]
 . link:./Decompiling-and-Reversing[Decompiling and Reversing]
 . link:./Static-and-Dynamic-Analysis[Static and Dynamic Analysis]
+====
+.Cryptography, Authentication, Identity
+[%collapsible]
+====
+. link:./Encryption-vs-Encoding-vs-Hashing-vs-Obfuscation-vs-Signing[Encryption vs Encoding vs Hashing vs Obfuscation vs Signing]

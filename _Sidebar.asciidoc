@@ -115,3 +115,4 @@
 . link:./Interesting-Malware[Interesting Malware]
 . link:./Malware-Features[Malware Features]
 . link:./Decompiling-and-Reversing[Decompiling and Reversing]
+. link:./Static-and-Dynamic-Analysis[Static and Dynamic Analysis]

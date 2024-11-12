@@ -1,5 +1,5 @@
 
-- Encryption vs Encoding vs Hashing vs Obfuscation vs Signing
+- [[Encryption vs Encoding vs Hashing vs Obfuscation vs Signing]]
 	- Be able to explain the differences between these things. 
 	- [Various attack models](https://en.wikipedia.org/wiki/Attack_model) (e.g. chosen-plaintext attack).
 

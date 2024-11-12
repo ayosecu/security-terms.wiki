@@ -114,3 +114,4 @@
 ====
 . link:./Interesting-Malware[Interesting Malware]
 . link:./Malware-Features[Malware Features]
+. link:./Decompiling-and-Reversing[Decompiling and Reversing]

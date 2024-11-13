@@ -124,3 +124,5 @@
 . link:./Encryption-standards-and-Implementations[Encryption standards and Implementations]
 . link:./Asymmetric-vs-Symmetric[Asymmetric vs Symmetric]
 . link:./Cyphers[Cyphers]
+. link:./Integrity-and-Authenticity-Primitives[Integrity and Authenticity Primitives]
+. link:./Entropy[Entropy]

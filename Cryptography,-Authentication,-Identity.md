@@ -3,13 +3,13 @@
 	- Be able to explain the differences between these things. 
 	- [Various attack models](https://en.wikipedia.org/wiki/Attack_model) (e.g. chosen-plaintext attack).
 
-- Encryption standards + implementations
+- [[Encryption standards and Implementations]]
 	- [RSA](https://en.wikipedia.org/wiki/RSA_(cryptosystem)) (asymmetrical).
 	- [AES](https://en.wikipedia.org/wiki/Advanced_Encryption_Standard) (symmetrical).
 	- [ECC](https://en.wikipedia.org/wiki/EdDSA) (namely ed25519) (asymmetric).
 	- [Chacha/Salsa](https://en.wikipedia.org/wiki/Salsa20#ChaCha_variant) (symmetric).
 
-- Asymmetric vs symmetric
+- [[Asymmetric vs Symmetric]]
 	- Asymmetric is slow, but good for establishing a trusted connection.
 	- Symmetric has a shared key and is faster. Protocols often use asymmetric to transfer symmetric key.
 	- Perfect forward secrecy - eg Signal uses this.

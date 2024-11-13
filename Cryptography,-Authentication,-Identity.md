@@ -14,7 +14,7 @@
 	- Symmetric has a shared key and is faster. Protocols often use asymmetric to transfer symmetric key.
 	- Perfect forward secrecy - eg Signal uses this.
 
-- Cyphers
+- [[Cyphers]]
 	- Block vs stream [ciphers](https://en.wikipedia.org/wiki/Cipher).
 	- [Block cipher modes of operation](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation).
 	- [AES-GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode).

@@ -19,12 +19,12 @@
 	- [Block cipher modes of operation](https://en.wikipedia.org/wiki/Block_cipher_mode_of_operation).
 	- [AES-GCM](https://en.wikipedia.org/wiki/Galois/Counter_Mode).
 
-- Integrity and authenticity primitives
+- [[Integrity and Authenticity Primitives]]
 	- [Hashing functions](https://en.wikipedia.org/wiki/Cryptographic_hash_function) e.g. MD5, Sha-1, BLAKE. Used for identifiers, very useful for fingerprinting malware samples.
 	- [Message Authentication Codes (MACs)](https://en.wikipedia.org/wiki/Message_authentication_code).
 	- [Keyed-hash MAC (HMAC)](https://en.wikipedia.org/wiki/HMAC).
 
-- Entropy
+- [[Entropy]]
 	- PRNG (pseudo random number generators).
 	- Entropy buffer draining.
 	- Methods of filling entropy buffer.

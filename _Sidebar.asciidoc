@@ -122,3 +122,4 @@
 ====
 . link:./Encryption-vs-Encoding-vs-Hashing-vs-Obfuscation-vs-Signing[Encryption vs Encoding vs Hashing vs Obfuscation vs Signing]
 . link:./Encryption-standards-and-Implementations[Encryption standards and Implementations]
+. link:./Asymmetric-vs-Symmetric[Asymmetric vs Symmetric]

@@ -29,7 +29,7 @@
 	- Entropy buffer draining.
 	- Methods of filling entropy buffer.
 
-- Authentication
+- [[Authentication]]
 	- Certificates 
 		- What info do certs contain, how are they signed? 
 		- Look at DigiNotar.
@@ -59,7 +59,7 @@
 		- Helps prevent successful phishing of credentials.
 	- Compare and contrast multi-factor auth methods.
 
-- Identity
+- [[Identity]]
 	- Access Control Lists (ACLs)
 		- Control which authenicated users can access which resources.
 	- Service accounts vs User accounts

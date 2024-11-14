@@ -126,3 +126,5 @@
 . link:./Cyphers[Cyphers]
 . link:./Integrity-and-Authenticity-Primitives[Integrity and Authenticity Primitives]
 . link:./Entropy[Entropy]
+. link:./Authentication[Authentication]
+. link:./Identity[Identity]

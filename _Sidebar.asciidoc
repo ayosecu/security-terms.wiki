@@ -134,3 +134,5 @@
 ====
 . link:./Patching[Patching]
 . link:./Data-Execution-Prevention[Data Execution Prevention]
+. link:./Address-Space-Layout-Randomization[Address Space Layout Randomization]
+. link:./Principle-of-Least-Privilege[Principle of Least Privilege]

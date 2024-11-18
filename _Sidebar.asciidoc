@@ -128,3 +128,8 @@
 . link:./Entropy[Entropy]
 . link:./Authentication[Authentication]
 . link:./Identity[Identity]
+====
+.Mitigations
+[%collapsible]
+====
+. link:./Patching[Patching]

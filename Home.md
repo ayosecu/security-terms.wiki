@@ -7,3 +7,4 @@
 - [[Exploits]]
 - [[Malware & Reversing]]
 - [[Cryptography, Authentication, Identity]]
+- [[Mitigations]]

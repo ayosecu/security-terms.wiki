@@ -133,3 +133,4 @@
 [%collapsible]
 ====
 . link:./Patching[Patching]
+. link:./Data-Execution-Prevention[Data Execution Prevention]

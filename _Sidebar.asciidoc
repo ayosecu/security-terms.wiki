@@ -137,3 +137,4 @@
 . link:./Address-Space-Layout-Randomization[Address Space Layout Randomization]
 . link:./Principle-of-Least-Privilege[Principle of Least Privilege]
 . link:./Code-Signing[Code Signing]
+. link:./Compiler-Security-Features[Compiler Security Features]

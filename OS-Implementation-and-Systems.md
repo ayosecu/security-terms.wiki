@@ -1,6 +1,6 @@
 
-- Privilege escalation techniques, and prevention.
-- Buffer Overflows.
+- [[Privilege Escalation Techniques, and Prevention]]
+- [[Buffer Overflows]]
 - Directory traversal (prevention).
 - Remote Code Execution / getting shells.
 - Local databases

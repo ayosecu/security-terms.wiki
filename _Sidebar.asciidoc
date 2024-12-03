@@ -146,3 +146,5 @@
 .OS Implementation and Systems
 [%collapsible]
 ====
+. link:./Privilege-Escalation-Techniques,-and-Prevention[Privilege Escalation Techniques, and Prevention]
+. link:./Buffer-Overflows[Buffer Overflows]

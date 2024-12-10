@@ -149,3 +149,4 @@
 . link:./Privilege-Escalation-Techniques,-and-Prevention[Privilege Escalation Techniques, and Prevention]
 . link:./Buffer-Overflows[Buffer Overflows]
 . link:./Directory-Traversal[Directory Traversal]
+. link:./Remote-Code-Execution[Remote Code Execution]

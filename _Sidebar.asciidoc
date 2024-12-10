@@ -151,3 +151,4 @@
 . link:./Directory-Traversal[Directory Traversal]
 . link:./Remote-Code-Execution[Remote Code Execution]
 . link:./Local-Databases[Local Databases]
+. link:./Windows-Security-Topics[Windows Security Topics]

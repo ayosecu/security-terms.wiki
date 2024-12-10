@@ -64,11 +64,10 @@
       - Creating symbolic links in /tmp to sensitive files for privilege escalation.
   - Mitigations:
     - Mount /tmp with the noexec option to prevent execution of binaries:
+    - Regularly clean /tmp to remove potentially harmful files.
 ```
 mount -o remount,noexec /tmp
 ```
-
-    - Regularly clean /tmp to remove potentially harmful files.
 
 ## 6. /shadow
   - What It Is:

@@ -16,7 +16,7 @@
 	- Buffer Overflows. 
 	- ROP. 
 	
-- *nix 
+- [[*nix Security]] 
 	- SELinux.
 	- Kernel, userspace, permissions.
 	- MAC vs DAC.
@@ -24,7 +24,7 @@
 	- /tmp - code can be saved here and executed.
 	- /shadow 
 	- LDAP - Lightweight Directory Browsing Protocol. Lets users have one password for many services. This is similar to Active Directory in windows.
-- MacOS
+- [[MacOS Security]]
 	- Gotofail error (SSL).
 	- MacSweeper.
 	- Research Mac vulnerabilities.

@@ -152,3 +152,5 @@
 . link:./Remote-Code-Execution[Remote Code Execution]
 . link:./Local-Databases[Local Databases]
 . link:./Windows-Security-Topics[Windows Security Topics]
+. link:./*nix-Security[*nix Security]
+. link:./MacOS-Security[MacOS Security]

@@ -6,7 +6,7 @@
 - [[Local Databases]]
 	- Some messaging apps use sqlite for storing messages.
 	- Useful for digital forensics, especially on phones.
-- Windows
+- [[Windows Security Topics]]
 	- Windows registry and group policy.
 	- Active Directory (AD).
 		- Bloodhound tool. 

@@ -1,0 +1,14 @@
+- Hypervisors.
+- Hyperjacking.
+- Containers, VMs, clusters.
+- Escaping techniques.
+	- Network connections from VMs / containers.  
+- Lateral movement and privilege escalation techniques.
+	- Cloud Service Accounts can be used for lateral movement and privilege escalation in Cloud environments.
+	- GCPloit tool for Google Cloud Projects.
+- Site isolation.
+- Side-channel attacks.
+	- Spectre, Meltdown.
+- Beyondcorp 
+	- Trusting the host but not the network.
+- Log4j vuln. 

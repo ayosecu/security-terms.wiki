@@ -2,7 +2,7 @@
 - [[Privilege Escalation Techniques, and Prevention]]
 - [[Buffer Overflows]]
 - [[Directory Traversal]] (prevention)
-- Remote Code Execution / getting shells.
+- [[Remote Code Execution]] (getting shells)
 - Local databases
 	- Some messaging apps use sqlite for storing messages.
 	- Useful for digital forensics, especially on phones.

@@ -1,7 +1,7 @@
 
 - [[Privilege Escalation Techniques, and Prevention]]
 - [[Buffer Overflows]]
-- Directory traversal (prevention).
+- [[Directory Traversal]] (prevention)
 - Remote Code Execution / getting shells.
 - Local databases
 	- Some messaging apps use sqlite for storing messages.

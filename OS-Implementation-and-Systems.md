@@ -3,7 +3,7 @@
 - [[Buffer Overflows]]
 - [[Directory Traversal]] (prevention)
 - [[Remote Code Execution]] (getting shells)
-- Local databases
+- [[Local Databases]]
 	- Some messaging apps use sqlite for storing messages.
 	- Useful for digital forensics, especially on phones.
 - Windows

@@ -1,5 +1,5 @@
-- Hypervisors.
-- Hyperjacking.
+- [[Hypervisors]]
+- [[Hyperjacking]]
 - Containers, VMs, clusters.
 - Escaping techniques.
 	- Network connections from VMs / containers.  

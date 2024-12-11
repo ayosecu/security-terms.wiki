@@ -160,3 +160,5 @@
 ====
 . link:./Hypervisors[Hypervisors]
 . link:./Hyperjacking[Hyperjacking]
+. link:./Containers,-VMs,-Clusters[Containers, VMs, Clusters]
+. link:./Escaping-Techniques[Escaping Techniques]

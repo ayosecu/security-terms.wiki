@@ -1,7 +1,7 @@
 - [[Hypervisors]]
 - [[Hyperjacking]]
-- Containers, VMs, clusters.
-- Escaping techniques.
+- [[Containers, VMs, Clusters]]
+- [[Escaping Techniques]]
 	- Network connections from VMs / containers.  
 - Lateral movement and privilege escalation techniques.
 	- Cloud Service Accounts can be used for lateral movement and privilege escalation in Cloud environments.

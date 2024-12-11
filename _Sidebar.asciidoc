@@ -158,4 +158,5 @@
 .Infrastructure (Prod, Cloud) Virtualization
 [%collapsible]
 ====
-
+. link:./Hypervisor[Hypervisor]
+. link:./Hyperjacking[Hyperjacking]

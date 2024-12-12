@@ -162,3 +162,5 @@
 . link:./Hyperjacking[Hyperjacking]
 . link:./Containers,-VMs,-Clusters[Containers, VMs, Clusters]
 . link:./Escaping-Techniques[Escaping Techniques]
+. link:./Lateral-Movement-and-Privilege-Escalation-Techniques[Lateral Movement and Privilege Escalation Techniques]
+. link:./Site-Isolation[Site Isolation]

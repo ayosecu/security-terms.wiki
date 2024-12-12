@@ -3,10 +3,10 @@
 - [[Containers, VMs, Clusters]]
 - [[Escaping Techniques]]
 	- Network connections from VMs / containers.  
-- Lateral movement and privilege escalation techniques.
+- [[Lateral Movement and Privilege Escalation Techniques]]
 	- Cloud Service Accounts can be used for lateral movement and privilege escalation in Cloud environments.
 	- GCPloit tool for Google Cloud Projects.
-- Site isolation.
+- [[Site Isolation]]
 - Side-channel attacks.
 	- Spectre, Meltdown.
 - Beyondcorp 

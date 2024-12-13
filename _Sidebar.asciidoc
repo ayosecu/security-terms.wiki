@@ -164,3 +164,6 @@
 . link:./Escaping-Techniques[Escaping Techniques]
 . link:./Lateral-Movement-and-Privilege-Escalation-Techniques[Lateral Movement and Privilege Escalation Techniques]
 . link:./Site-Isolation[Site Isolation]
+. link:./Side-Channel-Attacks[Side Channel Attacks]
+. link:./Beyondcorp[Beyondcorp]
+. link:./Log4j-Vulnerability[Log4j Vulnerability]

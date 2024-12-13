@@ -7,7 +7,7 @@
 	- Cloud Service Accounts can be used for lateral movement and privilege escalation in Cloud environments.
 	- GCPloit tool for Google Cloud Projects.
 - [[Site Isolation]]
-- [[Side-Channel Attacks]]
+- [[Side Channel Attacks]]
 	- Spectre, Meltdown.
 - [[Beyondcorp]] 
 	- Trusting the host but not the network.

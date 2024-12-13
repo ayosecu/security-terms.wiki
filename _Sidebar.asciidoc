@@ -167,3 +167,7 @@
 . link:./Side-Channel-Attacks[Side Channel Attacks]
 . link:./Beyondcorp[Beyondcorp]
 . link:./Log4j-Vulnerability[Log4j Vulnerability]
+====
+.Web Application
+[%collapsible]
+====

@@ -1,10 +1,10 @@
-- Same origin policy
+- [[Same Origin Policy]]
 	- Only accept requests from the same origin domain.  
-- CORS 
+- [[CORS]] 
 	- Cross-Origin Resource Sharing. Can specify allowed origins in HTTP headers. Sends a preflight request with options set asking if the server approves, and if the server approves, then the actual request is sent (eg. should client send auth cookies).
-- HSTS 
+- [[HSTS]] 
 	- Policies, eg what websites use HTTPS.
-- Cert transparency 
+- [[Cert Transparency]]
 	- Can verify certificates against public logs 	
 - HTTP Public Key Pinning
 	- (HPKP)

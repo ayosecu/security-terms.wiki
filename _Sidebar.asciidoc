@@ -174,4 +174,4 @@
 . link:./Same-Origin-Policy[Same Origin Policy]
 . link:./CORS[CORS]
 . link:./HSTS[HSTS]
-. link:./Certificate-Transparency[Certificate Transparency]
+. link:./Cert-Transparency[Cert Transparency]

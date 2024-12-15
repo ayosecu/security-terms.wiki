@@ -171,3 +171,5 @@
 .Web Application
 [%collapsible]
 ====
+. link:./Same-Origin-Policy[Same Origin Policy]
+. link:./CORS[CORS]

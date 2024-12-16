@@ -177,3 +177,6 @@
 . link:./Cert-Transparency[Cert Transparency]
 . link:./HTTP-Public-Key-Pinning[HTTP Public Key Pinning]
 . link:./Cookies[Cookies]
+. link:./CSRF[CSRF]
+. link:./XSS[XSS]
+. link:./SQLi[SQLi]

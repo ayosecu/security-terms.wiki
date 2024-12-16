@@ -10,10 +10,10 @@
 	- Deprecated by Google Chrome
 - [[Cookies]]
 	- httponly - cannot be accessed by javascript.
-- CSRF
+- [[CSRF]]
 	- Cross-Site Request Forgery.
 	- Cookies.
-- XSS
+- [[XSS]]
 	- Reflected XSS.
 	- Persistent XSS.
 	- DOM based /client-side XSS.

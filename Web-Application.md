@@ -18,12 +18,12 @@
 	- Persistent XSS.
 	- DOM based /client-side XSS.
 	- `<img scr=””>` will often load content from other websites, making a cross-origin HTTP request. 
-- SQLi 
+- [[SQLi]] 
 	- Person-in-the-browser (flash / java applets) (malware).
 	- Validation / sanitisation of webforms.
-- POST 
+- [[POST]] 
 	- Form data. 
-- GET 
+- [[GET]] 
 	- Queries. 
 	- Visible from URL.
 - Directory traversal 

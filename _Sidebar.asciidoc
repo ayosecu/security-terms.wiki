@@ -175,3 +175,5 @@
 . link:./CORS[CORS]
 . link:./HSTS[HSTS]
 . link:./Cert-Transparency[Cert Transparency]
+. link:./HTTP-Public-Key-Pinning[HTTP Public Key Pinning]
+. link:./Cookies[Cookies]

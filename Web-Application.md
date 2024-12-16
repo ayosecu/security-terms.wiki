@@ -6,10 +6,9 @@
 	- Policies, eg what websites use HTTPS.
 - [[Cert Transparency]]
 	- Can verify certificates against public logs 	
-- HTTP Public Key Pinning
-	- (HPKP)
+- [[HTTP Public Key Pinning]]
 	- Deprecated by Google Chrome
-- Cookies 
+- [[Cookies]]
 	- httponly - cannot be accessed by javascript.
 - CSRF
 	- Cross-Site Request Forgery.

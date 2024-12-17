@@ -38,7 +38,7 @@
 	- Is this a legitimate browser? Or a botnet?
 - [[Browser Extension Takeovers]]
 	- Miners, cred stealers, adware.
-- Local file inclusion
+- [[Local File Inclusion]]
 - Remote file inclusion (not as common these days)
 - SSRF 
 	- Server Side Request Forgery.

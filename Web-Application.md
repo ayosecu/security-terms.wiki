@@ -26,10 +26,10 @@
 - [[GET]] 
 	- Queries. 
 	- Visible from URL.
-- Directory traversal 
+- [[Directory Traversal]] 
 	- Find directories on the server you’re not meant to be able to see.
 	- There are tools that do this.
-- APIs 
+- [[APIs]] 
 	- Think about what information they return. 
 	- And what can be sent.
 - Beefhook

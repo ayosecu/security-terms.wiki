@@ -32,11 +32,11 @@
 - [[APIs]] 
 	- Think about what information they return. 
 	- And what can be sent.
-- Beefhook
+- [[Beefhook]]
 	- Get info about Chrome extensions.
-- User agents
+- [[User Agents]]
 	- Is this a legitimate browser? Or a botnet?
-- Browser extension take-overs
+- [[Browser Extension Takeovers]]
 	- Miners, cred stealers, adware.
 - Local file inclusion
 - Remote file inclusion (not as common these days)

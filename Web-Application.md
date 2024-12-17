@@ -32,7 +32,7 @@
 - [[APIs]] 
 	- Think about what information they return. 
 	- And what can be sent.
-- [[Beefhook]]
+- [[BeEF Hook]]
 	- Get info about Chrome extensions.
 - [[User Agents]]
 	- Is this a legitimate browser? Or a botnet?

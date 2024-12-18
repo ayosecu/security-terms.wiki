@@ -188,3 +188,8 @@
 . link:./User-Agents[User Agents]
 . link:./Browser-Extension-Takeovers[Browser Extension Takeovers]
 . link:./Local-File-Inclusion[Local File Inclusion]
+. link:./Remote-File-Inclusion[Remote File Inclusion]
+. link:./SSRF[SSRF]
+. link:./Web-Vuln-Scanners[Web Vuln Scanners]
+. link:./SQLmap[SQLmap]
+. link:./Malicious-Redirects[Malicious Redirects]

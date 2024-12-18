@@ -1,43 +1,3 @@
-.Network Security
-[%collapsible]
-====
-. link:./OSI-%28Open-Systems-Interconnection%29-Model[OSI (Open Systems Interconnection) Model]
-. link:./Firewall[Firewall]
-. link:./NAT-%28Network-Address-Translation%29[NAT (Network Address Translation)]
-. link:./DNS-%28Domain-Name-System%29[DNS (Domain Name System)]
-. link:./DNS-Exfiltration[DNS Exfiltration]
-. link:./ARP-%28Address-Resolution-Protocol%29[ARP (Address Resolution Protocol)]
-. link:./DHCP-%28Dynamic-Host-Configuration-Protocol%29[DHCP (Dynamic Host Configuration Protocol)]
-. link:./Multiplexing[Multiplexing]
-. link:./Traceroute[Traceroute]
-. link:./Nmap-%28Network-Mapper%29[Nmap (Network Mapper)]
-. link:./Person%E2%80%90in%E2%80%90the%E2%80%90Middle-%28PitM%29[Person‐in‐the‐Middle (PitM)]
-. link:./VPN-%28Virtual-Private-Network%29[VPN (Virtual Private Network)]
-. link:./Tor-%28The-Onion-Router%29[Tor (The Onion Router)]
-. link:./Proxy[Proxy]
-. link:./7-Proxies-won%27t-help-you[7 Proxies won't help you]
-. link:./BGP-%28Border-Gateway-Protocol%29[BGP (Border Gateway Protocol)]
-. link:./Network-Traffic-Analysis-Tools[Network Traffic Analysis Tools]
-. link:./HTTP%28S%29[HTTP(S)]
-. link:./SSL-TLS[SSL/TLS]
-. link:./TCP-UDP[TCP/UDP]
-. link:./ICMP[ICMP]
-. link:./Email-Protocols[Email Protocols]
-. link:./SSH[SSH]
-. link:./Telnet[Telnet]
-. link:./ARP[ARP]
-. link:./IRC[IRC]
-. link:./FTP-SFTP[FTP/SFTP]
-. link:./RPC[RPC]
-. link:./Service-Ports[Service Ports]
-. link:./HTTP-Header[HTTP Header]
-. link:./HTTP-Response-Headers[HTTP Response Headers]
-. link:./UDP-Header[UDP Header]
-. link:./Broadcast-Domain-vs-Collision-Domain[Broadcast Domain vs Collision Domain]
-. link:./Root-Store[Root Store]
-. link:./CAM-Table-Overflow[CAM Table Overflow]
-
-====
 .Detection
 [%collapsible]
 ====
@@ -70,6 +30,19 @@
 . link:./Run-a-scenario-from-A-to-Z[Run a scenario from A to Z]
 . link:./Good-Practices-for-Running-Incidents[Good Practices for Running Incidents]
 . link:./Important-Things-to-Know-and-Understand[Important Things to Know and Understand]
+====
+.Infrastructure (Prod, Cloud) Virtualization
+[%collapsible]
+====
+. link:./Hypervisors[Hypervisors]
+. link:./Hyperjacking[Hyperjacking]
+. link:./Containers,-VMs,-Clusters[Containers, VMs, Clusters]
+. link:./Escaping-Techniques[Escaping Techniques]
+. link:./Lateral-Movement-and-Privilege-Escalation-Techniques[Lateral Movement and Privilege Escalation Techniques]
+. link:./Site-Isolation[Site Isolation]
+. link:./Side-Channel-Attacks[Side Channel Attacks]
+. link:./Beyondcorp[Beyondcorp]
+. link:./Log4j-Vulnerability[Log4j Vulnerability]
 ====
 .Digital Forensics
 [%collapsible]
@@ -109,26 +82,6 @@
 . link:./Spoofing[Spoofing]
 . link:./Tools[Tools]
 ====
-.Malware & Reversing
-[%collapsible]
-====
-. link:./Interesting-Malware[Interesting Malware]
-. link:./Malware-Features[Malware Features]
-. link:./Decompiling-and-Reversing[Decompiling and Reversing]
-. link:./Static-and-Dynamic-Analysis[Static and Dynamic Analysis]
-====
-.Cryptography, Authentication, Identity
-[%collapsible]
-====
-. link:./Encryption-vs-Encoding-vs-Hashing-vs-Obfuscation-vs-Signing[Encryption vs Encoding vs Hashing vs Obfuscation vs Signing]
-. link:./Encryption-standards-and-Implementations[Encryption standards and Implementations]
-. link:./Asymmetric-vs-Symmetric[Asymmetric vs Symmetric]
-. link:./Cyphers[Cyphers]
-. link:./Integrity-and-Authenticity-Primitives[Integrity and Authenticity Primitives]
-. link:./Entropy[Entropy]
-. link:./Authentication[Authentication]
-. link:./Identity[Identity]
-====
 .Mitigations
 [%collapsible]
 ====
@@ -143,30 +96,44 @@
 . link:./Insecure-by-Exception[Insecure by Exception]
 . link:./Do-Not-Blame-the-User[Do Not Blame the User]
 ====
-.OS Implementation and Systems
+.Network Security
 [%collapsible]
 ====
-. link:./Privilege-Escalation-Techniques,-and-Prevention[Privilege Escalation Techniques, and Prevention]
-. link:./Buffer-Overflows[Buffer Overflows]
-. link:./Directory-Traversal[Directory Traversal]
-. link:./Remote-Code-Execution[Remote Code Execution]
-. link:./Local-Databases[Local Databases]
-. link:./Windows-Security-Topics[Windows Security Topics]
-. link:./*nix-Security[*nix Security]
-. link:./MacOS-Security[MacOS Security]
-====
-.Infrastructure (Prod, Cloud) Virtualization
-[%collapsible]
-====
-. link:./Hypervisors[Hypervisors]
-. link:./Hyperjacking[Hyperjacking]
-. link:./Containers,-VMs,-Clusters[Containers, VMs, Clusters]
-. link:./Escaping-Techniques[Escaping Techniques]
-. link:./Lateral-Movement-and-Privilege-Escalation-Techniques[Lateral Movement and Privilege Escalation Techniques]
-. link:./Site-Isolation[Site Isolation]
-. link:./Side-Channel-Attacks[Side Channel Attacks]
-. link:./Beyondcorp[Beyondcorp]
-. link:./Log4j-Vulnerability[Log4j Vulnerability]
+. link:./OSI-%28Open-Systems-Interconnection%29-Model[OSI (Open Systems Interconnection) Model]
+. link:./Firewall[Firewall]
+. link:./NAT-%28Network-Address-Translation%29[NAT (Network Address Translation)]
+. link:./DNS-%28Domain-Name-System%29[DNS (Domain Name System)]
+. link:./DNS-Exfiltration[DNS Exfiltration]
+. link:./ARP-%28Address-Resolution-Protocol%29[ARP (Address Resolution Protocol)]
+. link:./DHCP-%28Dynamic-Host-Configuration-Protocol%29[DHCP (Dynamic Host Configuration Protocol)]
+. link:./Multiplexing[Multiplexing]
+. link:./Traceroute[Traceroute]
+. link:./Nmap-%28Network-Mapper%29[Nmap (Network Mapper)]
+. link:./Person%E2%80%90in%E2%80%90the%E2%80%90Middle-%28PitM%29[Person‐in‐the‐Middle (PitM)]
+. link:./VPN-%28Virtual-Private-Network%29[VPN (Virtual Private Network)]
+. link:./Tor-%28The-Onion-Router%29[Tor (The Onion Router)]
+. link:./Proxy[Proxy]
+. link:./7-Proxies-won%27t-help-you[7 Proxies won't help you]
+. link:./BGP-%28Border-Gateway-Protocol%29[BGP (Border Gateway Protocol)]
+. link:./Network-Traffic-Analysis-Tools[Network Traffic Analysis Tools]
+. link:./HTTP%28S%29[HTTP(S)]
+. link:./SSL-TLS[SSL/TLS]
+. link:./TCP-UDP[TCP/UDP]
+. link:./ICMP[ICMP]
+. link:./Email-Protocols[Email Protocols]
+. link:./SSH[SSH]
+. link:./Telnet[Telnet]
+. link:./ARP[ARP]
+. link:./IRC[IRC]
+. link:./FTP-SFTP[FTP/SFTP]
+. link:./RPC[RPC]
+. link:./Service-Ports[Service Ports]
+. link:./HTTP-Header[HTTP Header]
+. link:./HTTP-Response-Headers[HTTP Response Headers]
+. link:./UDP-Header[UDP Header]
+. link:./Broadcast-Domain-vs-Collision-Domain[Broadcast Domain vs Collision Domain]
+. link:./Root-Store[Root Store]
+. link:./CAM-Table-Overflow[CAM Table Overflow]
 ====
 .Web Application
 [%collapsible]
@@ -193,3 +160,35 @@
 . link:./Web-Vuln-Scanners[Web Vuln Scanners]
 . link:./SQLmap[SQLmap]
 . link:./Malicious-Redirects[Malicious Redirects]
+====
+.Cryptography, Authentication, Identity
+[%collapsible]
+====
+. link:./Encryption-vs-Encoding-vs-Hashing-vs-Obfuscation-vs-Signing[Encryption vs Encoding vs Hashing vs Obfuscation vs Signing]
+. link:./Encryption-standards-and-Implementations[Encryption standards and Implementations]
+. link:./Asymmetric-vs-Symmetric[Asymmetric vs Symmetric]
+. link:./Cyphers[Cyphers]
+. link:./Integrity-and-Authenticity-Primitives[Integrity and Authenticity Primitives]
+. link:./Entropy[Entropy]
+. link:./Authentication[Authentication]
+. link:./Identity[Identity]
+====
+.OS Implementation and Systems
+[%collapsible]
+====
+. link:./Privilege-Escalation-Techniques,-and-Prevention[Privilege Escalation Techniques, and Prevention]
+. link:./Buffer-Overflows[Buffer Overflows]
+. link:./Directory-Traversal[Directory Traversal]
+. link:./Remote-Code-Execution[Remote Code Execution]
+. link:./Local-Databases[Local Databases]
+. link:./Windows-Security-Topics[Windows Security Topics]
+. link:./*nix-Security[*nix Security]
+. link:./MacOS-Security[MacOS Security]
+====
+.Malware & Reversing
+[%collapsible]
+====
+. link:./Interesting-Malware[Interesting Malware]
+. link:./Malware-Features[Malware Features]
+. link:./Decompiling-and-Reversing[Decompiling and Reversing]
+. link:./Static-and-Dynamic-Analysis[Static and Dynamic Analysis]

@@ -39,9 +39,10 @@
 - [[Browser Extension Takeovers]]
 	- Miners, cred stealers, adware.
 - [[Local File Inclusion]]
-- Remote file inclusion (not as common these days)
-- SSRF 
+- [[Remote File Inclusion]]
+	- Not as common these days
+- [[SSRF]] 
 	- Server Side Request Forgery.
-- Web vuln scanners. 
-- SQLmap.
-- Malicious redirects.
+- [[Web Vuln Scanners]]
+- [[SQLmap]]
+- [[Malicious Redirects]]

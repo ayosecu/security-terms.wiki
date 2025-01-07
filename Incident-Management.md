@@ -23,6 +23,6 @@
 	- Understand why you should assume good intent, and how to work with people rather than against them.
 	- Prevent future incidents with the same root cause
 
-  - Response models
+- [[Response Models]]
   	- SANS' PICERL (Preparation, Identification, Containement, Eradication, Recovery, Lessons learned)
    	- Google's IMAG (Incident Management At Google)

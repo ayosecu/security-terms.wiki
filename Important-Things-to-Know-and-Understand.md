@@ -32,16 +32,4 @@ Here’s an overview of each of these critical areas in incident management, wit
   - Why It’s Important: Preventative measures save time, resources, and reduce organizational risk. Learning from each incident strengthens overall defenses.
   - Implementation: Use the Lessons Learned stage to create actionable follow-ups, such as patching vulnerabilities, updating configurations, or training staff.
 
-## 9. Response Models
-  - SANS PICERL Model:
-    - Preparation: Develop response playbooks, train teams, and establish clear protocols.
-    - Identification: Detect, validate, and assess incidents.
-    - Containment: Limit the attacker’s access without causing further harm.
-    - Eradication: Remove the attacker from the environment.
-    - Recovery: Restore normal operations securely.
-    - Lessons Learned: Review the response, document findings, and adjust protocols.
-  - Google’s IMAG (Incident Management at Google):
-    - Focuses on: Speed, scalability, and post-incident documentation. IMAG emphasizes rapid response, clear communication, and robust post-mortem analysis to learn from every incident.
-  - Why Response Models Matter: Both models provide structure and ensure a systematic approach, reducing oversights and enabling continuous improvement.
-
 Understanding these concepts equips incident responders to handle incidents methodically, reducing risks and creating a proactive security posture for the organization.

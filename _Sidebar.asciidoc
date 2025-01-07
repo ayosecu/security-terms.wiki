@@ -30,6 +30,7 @@
 . link:./Run-a-scenario-from-A-to-Z[Run a scenario from A to Z]
 . link:./Good-Practices-for-Running-Incidents[Good Practices for Running Incidents]
 . link:./Important-Things-to-Know-and-Understand[Important Things to Know and Understand]
+. link:./Response-Models[Response Models]
 ====
 .Infrastructure (Prod, Cloud) Virtualization
 [%collapsible]
